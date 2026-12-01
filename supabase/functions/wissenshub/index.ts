@@ -6,6 +6,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2.110.8";
 // ---------------------------------------------------------------------------
 const ALLOWED_ORIGINS = [
   "https://pgoutzeris-stack.github.io",
+  "https://roots-intranet.app",
   "http://localhost",
   "http://localhost:3000",
   "http://localhost:5173",
